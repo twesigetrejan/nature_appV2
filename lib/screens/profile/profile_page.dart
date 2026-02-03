@@ -1,3 +1,4 @@
+// profile_page.dart
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 
@@ -13,7 +14,7 @@ class ProfilePage extends StatelessWidget {
           onPressed: () {
             context.go('/');
           },
-          child: const Text('Back to Home'),
+          child: const Text('Go back to Home'),
         ),
       ),
     );
